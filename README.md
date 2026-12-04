@@ -1,7 +1,5 @@
 ## Hi there 👋
 
-##### feat(math): add Fortran functions on Natsu's birthday
-
 <!--
 **Og-yt/Og-yt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
